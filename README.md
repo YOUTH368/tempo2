@@ -10,9 +10,9 @@ Junyan Huang · Wenzhou University · 数学论文与 Lean 证明归档 · 2026-
 --- | --- | ---
 Steinerberger §28 欧氏距离方差 | [PDF](results/manuscripts/variance/preprint.pdf) · [LaTeX](results/manuscripts/variance/) | [审稿版](editions/variance/Review.pdf) · [源文件](editions/variance/)
 REGS 超图换边 | [PDF](results/manuscripts/hyper/preprint.pdf) · [LaTeX](results/manuscripts/hyper/) | [审稿版](editions/hyper/Review.pdf) · [源文件](editions/hyper/)
-REGS 毛毛虫树 | [PDF](results/manuscripts/trees/preprint.pdf) · [LaTeX](results/manuscripts/trees/) | [审稿版](editions/trees/Review.pdf) · [源文件](editions/trees/)
+REGS 毛毛虫树 | [最新版 PDF](https://github.com/YOUTH368/regs-caterpillar-twins/blob/main/caterpillar-twins.pdf) | [Lean 快照](editions/trees/Lean-snapshot.zip)
 
-三篇预印本保留 2026-12-18 的版本。审稿版指期刊格式的稿件，未据此声明已投稿或通过同行评审。各项目的作者、许可、原始问题、已知结论和未解决部分以对应文件为准。
+距离方差与超图换边两篇预印本保留 2026-12-18 的版本。审稿版指期刊格式的稿件，未据此声明已投稿或通过同行评审。各项目的作者、许可、原始问题、已知结论和未解决部分以对应文件为准。
 
 ## 形式化证明与后续进展
 
@@ -24,4 +24,4 @@ REGS 毛毛虫树 | [PDF](results/manuscripts/trees/preprint.pdf) · [LaTeX](res
 
 ## 验证
 
-完整包内含本页、来源索引、全部研究文件及 SHA256SUMS，外部另附压缩包散列。用 Python 3.10 或以上版本运行 python results/manuscripts/verify_snapshot.py 检查三稿归档。完整重编方法见[复现说明](results/manuscripts/README.md)。本次归档核对文件及既有日志，未重新编译全部项目。保留源文件及现有许可，未打包 Git 历史、工具链缓存和私人通信。
+完整包内含本页、来源索引、本仓库研究文件及 SHA256SUMS，外部另附压缩包散列。用 Python 3.10 或以上版本运行 python results/manuscripts/verify_snapshot.py 检查三稿归档。完整重编方法见[复现说明](results/manuscripts/README.md)。本次归档核对文件及既有日志，未重新编译全部项目。保留源文件及现有许可，未打包 Git 历史、工具链缓存和私人通信。
